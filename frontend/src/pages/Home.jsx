@@ -36,55 +36,79 @@ const Home = () => {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-black via-gray-900 to-black">
+    <div className="min-h-screen bg-gradient-to-b from-black via-gray-900 to-black relative overflow-hidden">
+      {/* Animated Background */}
+      <AnimatedBackground />
+
       {/* Warning Banner */}
-      <div className="bg-red-600 text-white py-4 px-6 text-center font-bold text-lg md:text-xl animate-pulse">
-        <AlertCircle className="inline-block mr-2 mb-1" size={24} />
+      <div className="relative z-10 bg-red-600 text-white py-4 px-6 text-center font-bold text-lg md:text-xl animate-glow">
+        <AlertCircle className="inline-block mr-2 mb-1 animate-bounce" size={24} />
         🚨🚨 PENGUMUMAN PENTING 🚨🚨
       </div>
 
       {/* Main Content */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
         {/* Title */}
-        <div className="text-center mb-12">
-          <h1 className="text-4xl md:text-6xl font-black text-white mb-4 tracking-tight">
-            DPO – DICARI PAKEK OTAK
-          </h1>
-          <div className="h-1 w-32 bg-red-600 mx-auto rounded-full"></div>
-        </div>
+        <ScrollReveal>
+          <div className="text-center mb-12">
+            <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white mb-4 tracking-tight text-glow animate-float">
+              DPO – DICARI PAKEK OTAK
+            </h1>
+            <div className="h-1 w-32 bg-gradient-to-r from-red-600 via-red-500 to-red-600 mx-auto rounded-full animate-pulse"></div>
+          </div>
+        </ScrollReveal>
 
         {/* Hero Section */}
-        <HeroSection data={data} />
+        <ScrollReveal delay={100}>
+          <HeroSection data={data} />
+        </ScrollReveal>
 
         {/* Physical Traits */}
-        <PhysicalTraits data={data} />
+        <ScrollReveal delay={200}>
+          <PhysicalTraits data={data} />
+        </ScrollReveal>
 
         {/* Game Traits */}
-        <GameTraits data={data} />
+        <ScrollReveal delay={100}>
+          <GameTraits data={data} />
+        </ScrollReveal>
 
         {/* Skill Set */}
-        <SkillSet data={data} />
+        <ScrollReveal delay={100}>
+          <SkillSet data={data} />
+        </ScrollReveal>
 
         {/* Online Identity */}
-        <OnlineIdentity data={data} />
+        <ScrollReveal delay={100}>
+          <OnlineIdentity data={data} />
+        </ScrollReveal>
 
         {/* Dangerous Habits */}
-        <DangerousHabits data={data} />
+        <ScrollReveal delay={100}>
+          <DangerousHabits data={data} />
+        </ScrollReveal>
 
         {/* Reward */}
-        <Reward data={data} />
+        <ScrollReveal delay={100}>
+          <Reward data={data} />
+        </ScrollReveal>
 
         {/* Procedure */}
-        <Procedure data={data} />
+        <ScrollReveal delay={100}>
+          <Procedure data={data} />
+        </ScrollReveal>
       </div>
 
       {/* Footer */}
-      <footer className="bg-black border-t border-gray-800 py-8 mt-16">
+      <footer className="relative z-10 bg-black border-t border-gray-800 py-8 mt-16">
         <div className="max-w-7xl mx-auto px-4 text-center text-gray-400">
           <p className="text-sm">⚠️ Disclaimer: Ini adalah konten satir dan humor. Tidak ada maksud untuk menyinggung siapapun.</p>
           <p className="text-xs mt-2">© 2025 DPO Mobile Legends. All rights reserved.</p>
         </div>
       </footer>
+
+      {/* WhatsApp Button */}
+      <WhatsAppButton />
     </div>
   );
 };
