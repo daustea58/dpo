@@ -11,6 +11,9 @@ import OnlineIdentity from '../components/OnlineIdentity';
 import DangerousHabits from '../components/DangerousHabits';
 import Reward from '../components/Reward';
 import Procedure from '../components/Procedure';
+import WhatsAppButton from '../components/WhatsAppButton';
+import AnimatedBackground from '../components/AnimatedBackground';
+import ScrollReveal from '../components/ScrollReveal';
 
 const Home = () => {
   const [data, setData] = useState(null);
